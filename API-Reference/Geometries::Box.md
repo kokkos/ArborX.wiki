@@ -14,7 +14,7 @@ The class template `ArborX::Box` defines a multi-dimensional axis-aligned box.
 : dimension of the box
 
 `Coordinate`
-: type of vertex coordinates: float or double
+: type of vertex coordinates (must be default constructible)
 
 ## Member types
 None

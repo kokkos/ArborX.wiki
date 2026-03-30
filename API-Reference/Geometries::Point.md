@@ -14,7 +14,7 @@ The class template `ArborX::Point` defines a multi-dimensional point.
 : dimension of the point
 
 `Coordinate`
-: type of vertex coordinates (e.g., float or double)
+: type of vertex coordinates (must be default constructible)
 
 ## Member types
 None

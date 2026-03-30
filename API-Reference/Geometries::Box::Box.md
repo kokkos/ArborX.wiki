@@ -6,7 +6,7 @@ KOKKOS_FUNCTION
 constexpr Box(); // (1)
 
 KOKKOS_FUNCTION
-constexpr Box(ArborX::Point<DIM, Coordinate> const &minCorner, 
+constexpr Box(ArborX::Point<DIM, Coordinate> const &minCorner,
               ArborX::Point<DIM, Coordinate> const &maxCorner); // (2)
 ```
 1) Default constructor. Constructs an invalid box, i.e., the coordinates of the minCorner are larger than the coordinates of the maxCorner.
@@ -18,4 +18,4 @@ constexpr Box(ArborX::Point<DIM, Coordinate> const &minCorner,
 
 #### Type requirements
 * `DIM` must be an integer greater than zero
-* `Coordinate` must be floating point`
+* `Coordinate` must be must be a type that is default constructible

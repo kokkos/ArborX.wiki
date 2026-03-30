@@ -8,6 +8,5 @@ constexpr auto &minCorner(); // (1)
 KOKKOS_FUNCTION
 constexpr auto const &minCorner() const; // (2)
 ```
-1) Returns a reference to the minimum corner. This can be used to modify the
-minimum corner of the box.
-2) Returns a constant reference to the minimum corner.
+1) Returns a reference to the corner with minimal coordinates. This can be used to modify the corner.
+2) Returns a constant reference to the corner with minimal coordinates.
