@@ -7,14 +7,14 @@ template <int DIM, class Coordinate = float>
 struct Box;
 ```
 
-The class template `ArborX::Box` defines an axis-aligned box.
+The class template `ArborX::Box` defines a multi-dimensional axis-aligned box.
 
 ## Template parameter
 `DIM`
 : dimension of the box
 
 `Coordinate`
-: type of vertex coordinates: float or double
+: type of vertex coordinates (must be default constructible)
 
 ## Member types
 None

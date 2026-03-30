@@ -8,6 +8,5 @@ constexpr auto &maxCorner(); // (1)
 KOKKOS_FUNCTION
 constexpr auto const &maxCorner() const; // (2)
 ```
-1) Returns a reference to the maximum corner. This can be used to modify the
-maximum corner of the box.
-2) Returns a constant reference to the maximum corner.
+1) Returns a reference to the corner with maximal coordinates. This can be used to modify the corner.
+2) Returns a constant reference to the corner with maximal coordinates.

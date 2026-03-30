@@ -23,12 +23,12 @@ AccessTraits<View, std::enable_if_t<Kokkos::is_view<View>{}>>;
 
 ## Template parameters
 `T`
-: User data type.
+: User data container.
 
 ## Member types
 Member type | Description
 --- | ---
-`memory_space` | A valid Kokkos memory space
+`memory_space` | A valid Kokkos memory space that the data resides in
 
 ## Static member functions
 | | |
@@ -111,9 +111,7 @@ int main(int argc, char *argv[])
 
   Kokkos::parallel_for(1, KOKKOS_LAMBDA(int i) {
     for (int j = offset(i); j < offset(i + 1); ++j)
-    {
       printf("%i %i\n", i, indices(j));
-    }
   });
 
   return 0;

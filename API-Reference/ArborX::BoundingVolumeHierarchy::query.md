@@ -48,6 +48,7 @@ for (auto predicate : predicates)
 `values` stores the values of the objects stored in the tree that satisfy the predicates.
 `offsets` stores the locations in the `values` view that start a predicate, that is, `predicates(i)` is satisfied by `primitives(indexable_getter(values(j)))` for `offsets(i) <= j < offsets(i+1)`.
 Following the usual convention, `offsets(n) == values.size()`, where `n` is the number of queries that were performed and `values.size()` is the total number of collisions.
+
 3. TODO
 
 ## Parameters
