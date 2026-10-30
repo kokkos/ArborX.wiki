@@ -14,5 +14,5 @@ jobs:
       uses: ad-m/github-push-action@master
       with:
         github_token: ${{ secrets.dalg24_deploy_arborx_wiki }}
-        repository: arborx/ArborX.wiki
+        repository: kokkos/ArborX.wiki
         branch: master
